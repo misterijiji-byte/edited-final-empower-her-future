@@ -92,7 +92,7 @@ function Index() {
             </div>
             <div className="relative">
               <div className="overflow-hidden rounded-[2rem] shadow-elevated">
-                <img src={whyFargef.url} alt="FARGEF women and girls in traditional attire" className="h-[560px] w-full object-cover" />
+                <img src={whyFargef} alt="FARGEF women and girls in traditional attire" className="h-[560px] w-full object-cover" />
               </div>
               <div className="absolute -bottom-6 -left-6 hidden rounded-3xl bg-gradient-brand p-6 text-white shadow-elevated sm:block w-64">
                 <div className="text-xs uppercase tracking-[0.2em] text-white/80">Trusted by</div>
