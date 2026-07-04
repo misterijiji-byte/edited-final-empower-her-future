@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, GraduationCap, HeartPulse, Sparkles, Users, ShieldCheck, Eye, Compass, Quote } from "lucide-react";
 import { IMG } from "@/lib/images";
-import whyFargef from "@/assets/why-fargef.jpg.asset.json";
+const whyFargef = "/images/why-fargef.jpg";
 import { Counter } from "@/components/counter";
 
 export const Route = createFileRoute("/")({
