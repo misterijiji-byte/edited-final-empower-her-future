@@ -1,25 +1,21 @@
-import founder from "@/assets/picture_1.png.asset.json";
-import trustee1 from "@/assets/picture_2.png.asset.json";
-import trustee2 from "@/assets/picture_3.png.asset.json";
-import wmhd1 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_1.jpg.asset.json";
-import wmhd2 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_2.jpg.asset.json";
-import wmhd4 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_4.jpg.asset.json";
-import wmhd5 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_5.jpg.asset.json";
-import wmhd7 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_7.jpg.asset.json";
-
 const logoUrl = "/images/logo.png";
 const heroUrl = "/images/hero.jpg";
+const wmhd1 = "/images/WORLD_MENSTRUAL_HYGIENE_DAY_2026_1.jpg";
+const wmhd2 = "/images/WORLD_MENSTRUAL_HYGIENE_DAY_2026_2.jpg";
+const wmhd4 = "/images/WORLD_MENSTRUAL_HYGIENE_DAY_2026_4.jpg";
+const wmhd5 = "/images/WORLD_MENSTRUAL_HYGIENE_DAY_2026_5.jpg";
+const wmhd7 = "/images/WORLD_MENSTRUAL_HYGIENE_DAY_2026_7.jpg";
 
 export const IMG = {
   logo: logoUrl,
-  founder: founder.url,
-  trustee1: trustee1.url,
-  trustee2: trustee2.url,
-  wmhd: [heroUrl, wmhd2.url, wmhd7.url, wmhd1.url, wmhd5.url, wmhd4.url],
-  wmhd1: wmhd1.url,
-  wmhd2: wmhd2.url,
+  founder: "/images/picture_1.png",
+  trustee1: "/images/picture_2.png",
+  trustee2: "/images/picture_3.png",
+  wmhd: [heroUrl, wmhd2, wmhd7, wmhd1, wmhd5, wmhd4],
+  wmhd1,
+  wmhd2,
   wmhd3: heroUrl,
-  wmhd4: wmhd4.url,
-  wmhd5: wmhd5.url,
-  wmhd7: wmhd7.url,
+  wmhd4,
+  wmhd5,
+  wmhd7,
 };
