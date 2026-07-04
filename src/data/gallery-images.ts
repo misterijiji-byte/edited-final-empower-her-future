@@ -1,11 +1,4 @@
 // Gallery image registry — each line is one photo.
-import _wmhd1 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_1.jpg.asset.json";
-import _wmhd2 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_2.jpg.asset.json";
-import _wmhd3 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_3.jpg.asset.json";
-import _wmhd4 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_4.jpg.asset.json";
-import _wmhd5 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_5.jpg.asset.json";
-import _wmhd7 from "@/assets/WORLD_MENSTRUAL_HYGIENE_DAY_2026_7.jpg.asset.json";
-
 // Images for World Menstrual Hygiene Day 2026 
 import WMHD1 from "@/assets/WMHD1.jpg"
 import WMHD2 from "@/assets/WMHD2.jpg"
@@ -102,13 +95,6 @@ import ATSWC2 from "@/assets/ATSWC2.jpg"
 import ATSWC3 from "@/assets/ATSWC3.jpg"
 import ATSWC4 from "@/assets/ATSWC4.jpg"
 import ATSWC5 from "@/assets/ATSWC5.jpg"
-
-const wmhd1 = _wmhd1.url;
-const wmhd2 = _wmhd2.url;
-const wmhd3 = _wmhd3.url;
-const wmhd4 = _wmhd4.url;
-const wmhd5 = _wmhd5.url;
-const wmhd7 = _wmhd7.url;
 
 // 2. Category tabs shown above the gallery grid.
 export const CATS = [
