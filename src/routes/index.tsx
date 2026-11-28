@@ -4,6 +4,7 @@ import { ArrowRight, GraduationCap, HeartPulse, Sparkles, Users, ShieldCheck, Ey
 import { IMG } from "@/lib/images";
 const whyFargef = "/images/why-fargef.jpg";
 import { Counter } from "@/components/counter";
+import { VideoShowcase } from "@/components/video-showcase";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -62,6 +63,9 @@ function Index() {
           </div>
         </div>
       </section>
+
+      {/* VIDEOS */}
+      <VideoShowcase />
 
       {/* WHY FARGEF */}
       <section className="relative py-24 sm:py-32">
