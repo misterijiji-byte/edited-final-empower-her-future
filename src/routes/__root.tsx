@@ -35,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -79,10 +79,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "FARGEF — Fathur Rahman Girl Child Empowerment Foundation" },
-      { name: "description", content: "Empowering girls through education, healthcare, talent development and leadership across hard-to-reach communities in Nigeria." },
+      {
+        name: "description",
+        content:
+          "Empowering girls through education, healthcare, talent development and leadership across hard-to-reach communities in Nigeria.",
+      },
       { name: "author", content: "FARGEF" },
       { property: "og:title", content: "FARGEF — Every Girl is Phenomenal" },
-      { property: "og:description", content: "Empowering Girls. Transforming Communities. Building Futures." },
+      {
+        property: "og:description",
+        content: "Empowering Girls. Transforming Communities. Building Futures.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
