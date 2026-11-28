@@ -85,7 +85,6 @@ export function VideoShowcase() {
                   {video.label}
                 </div>
                 <h3 className="mt-2 text-lg font-bold leading-snug">{video.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">Tap to play right here</p>
               </div>
             </button>
           ))}
