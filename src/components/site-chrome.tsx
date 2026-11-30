@@ -52,72 +52,74 @@ export function SiteHeader() {
   }, [open]);
 
   return (
-    <header
-      className={`sticky top-0 z-50 w-full transition-all ${
-        scrolled ? "glass border-b border-border/60" : "bg-transparent"
-      }`}
-    >
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
-        <Link to="/" className="flex min-w-0 items-center gap-2.5 shrink-0 text-white">
-          <img
-            src={IMG.logo}
-            alt="FARGEF logo"
-            className="h-10 w-10 rounded-full object-contain shrink-0"
-          />
-          <div className="block min-w-0">
-            <div className="text-xs sm:text-sm font-extrabold leading-tight tracking-tight max-w-[200px] sm:max-w-none">
-              FATHUR RAHMAN GIRL CHILD
-              <br />
-              EMPOWERMENT FOUNDATION
+    <>
+      <header
+        className={`sticky top-0 z-50 w-full transition-all ${
+          scrolled ? "glass border-b border-border/60" : "bg-transparent"
+        }`}
+      >
+        <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
+          <Link to="/" className="flex min-w-0 items-center gap-2.5 shrink-0 text-white">
+            <img
+              src={IMG.logo}
+              alt="FARGEF logo"
+              className="h-10 w-10 rounded-full object-contain shrink-0"
+            />
+            <div className="block min-w-0">
+              <div className="text-xs sm:text-sm font-extrabold leading-tight tracking-tight max-w-[200px] sm:max-w-none">
+                FATHUR RAHMAN GIRL CHILD
+                <br />
+                EMPOWERMENT FOUNDATION
+              </div>
             </div>
-          </div>
-        </Link>
-
-        <nav className="ml-auto hidden items-center gap-1 lg:flex">
-          {NAV.map((n) => (
-            <Link
-              key={n.to}
-              to={n.to}
-              activeOptions={{ exact: n.to === "/" }}
-              className="rounded-full px-3.5 py-2 text-sm font-medium text-white transition hover:bg-white/10"
-              activeProps={{ className: "bg-white/15 text-white" }}
-            >
-              {n.label}
-            </Link>
-          ))}
-        </nav>
-
-        <div className="ml-auto flex items-center gap-2 lg:ml-2">
-          <button
-            type="button"
-            onClick={toggle}
-            aria-label="Toggle dark mode"
-            className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-white/10 text-white transition hover:bg-white/20"
-          >
-            {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-          </button>
-          <Link
-            to="/donate"
-            className="hidden items-center gap-1.5 rounded-full bg-gradient-flame px-4 py-2 text-sm font-semibold text-white shadow-elevated transition hover:scale-[1.02] sm:inline-flex"
-          >
-            <Heart className="h-4 w-4" /> Support a Girl
           </Link>
-          <button
-            type="button"
-            onClick={() => setOpen(true)}
-            aria-label="Open menu"
-            className="grid h-10 w-10 place-items-center rounded-full border border-border bg-background/60 lg:hidden"
-          >
-            <Menu className="h-5 w-5" />
-          </button>
+
+          <nav className="ml-auto hidden items-center gap-1 lg:flex">
+            {NAV.map((n) => (
+              <Link
+                key={n.to}
+                to={n.to}
+                activeOptions={{ exact: n.to === "/" }}
+                className="rounded-full px-3.5 py-2 text-sm font-medium text-white transition hover:bg-white/10"
+                activeProps={{ className: "bg-white/15 text-white" }}
+              >
+                {n.label}
+              </Link>
+            ))}
+          </nav>
+
+          <div className="ml-auto flex items-center gap-2 lg:ml-2">
+            <button
+              type="button"
+              onClick={toggle}
+              aria-label="Toggle dark mode"
+              className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-white/10 text-white transition hover:bg-white/20"
+            >
+              {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </button>
+            <Link
+              to="/donate"
+              className="hidden items-center gap-1.5 rounded-full bg-gradient-flame px-4 py-2 text-sm font-semibold text-white shadow-elevated transition hover:scale-[1.02] sm:inline-flex"
+            >
+              <Heart className="h-4 w-4" /> Support a Girl
+            </Link>
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              aria-label="Open menu"
+              className="grid h-10 w-10 place-items-center rounded-full border border-border bg-background/60 lg:hidden"
+            >
+              <Menu className="h-5 w-5" />
+            </button>
+          </div>
         </div>
-      </div>
+      </header>
 
       {/* Mobile / nav popout — solid royal blue */}
       {open && (
         <div
           data-fargef-menu
-          className="fixed inset-0 z-[60] flex flex-col"
+          className="fixed inset-0 z-[60] flex flex-col bg-[color:var(--royal)]"
           role="dialog"
           aria-modal="true"
         >
@@ -161,7 +163,7 @@ export function SiteHeader() {
           </nav>
         </div>
       )}
-    </header>
+    </>
   );
 }
 
