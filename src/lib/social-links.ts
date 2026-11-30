@@ -25,6 +25,14 @@ export const SOCIAL_LINKS: SocialLink[] = [
     href: "https://www.tiktok.com/@fargeftagip?_r=1&_t=ZS-9BpjzmruDV2",
     Icon: TikTokIcon,
   },
-  { label: "Facebook", Icon: Facebook },
-  { label: "YouTube", Icon: Youtube },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/share/1J1XWub7BW/",
+    Icon: Facebook,
+  },
+  {
+    label: "YouTube",
+    href: "https://youtube.com/@rahamaabubakar6437?si=-0JxVpfnz9YE0qkf",
+    Icon: Youtube,
+  },
 ];
