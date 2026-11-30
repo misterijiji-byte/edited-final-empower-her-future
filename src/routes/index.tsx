@@ -188,28 +188,44 @@ function Index() {
                 Icon: GraduationCap,
                 t: "Education",
                 d: "Empowering girls through learning and leadership.",
+                img: "/images/highlights/education.jpg",
               },
               {
                 Icon: HeartPulse,
                 t: "Healthcare",
                 d: "Delivering free medical care to underserved communities.",
+                img: "/images/highlights/healthcare.jpg",
               },
               {
                 Icon: Sparkles,
                 t: "Talent Development",
                 d: "Discovering and rewarding exceptional girls.",
+                img: "/images/highlights/talent-development.jpg",
               },
-              { Icon: Users, t: "Leadership Skills", d: "Preparing girls for tomorrow's careers." },
-            ].map(({ Icon, t, d }) => (
+              {
+                Icon: Users,
+                t: "Leadership Skills",
+                d: "Preparing girls for tomorrow's careers.",
+                img: "/images/highlights/leadership-skills.jpg",
+              },
+            ].map(({ Icon, t, d, img }) => (
               <article
                 key={t}
-                className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 transition hover:-translate-y-1 hover:shadow-elevated"
+                className="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:-translate-y-1 hover:shadow-elevated"
               >
-                <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-brand text-white">
-                  <Icon className="h-6 w-6" />
+                <img
+                  src={img}
+                  alt={`${t} program highlight`}
+                  loading="lazy"
+                  className="h-44 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="p-7">
+                  <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-brand text-white">
+                    <Icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="mt-5 text-xl font-bold">{t}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{d}</p>
                 </div>
-                <h3 className="mt-5 text-xl font-bold">{t}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{d}</p>
               </article>
             ))}
           </div>
