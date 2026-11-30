@@ -213,12 +213,14 @@ function Index() {
                 key={t}
                 className="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:-translate-y-1 hover:shadow-elevated"
               >
-                <img
-                  src={img}
-                  alt={`${t} program highlight`}
-                  loading="lazy"
-                  className="h-44 w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
+                <div className="flex aspect-[4/3] items-center justify-center bg-accent/50 p-3">
+                  <img
+                    src={img}
+                    alt={`${t} program highlight`}
+                    loading="lazy"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
                 <div className="p-7">
                   <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-brand text-white">
                     <Icon className="h-6 w-6" />
