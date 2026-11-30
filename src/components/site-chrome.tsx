@@ -1,6 +1,19 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Menu, X, Moon, Sun, Heart, Facebook, Instagram, Linkedin, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import {
+  Menu,
+  X,
+  Moon,
+  Sun,
+  Heart,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Youtube,
+  Mail,
+  Phone,
+  MapPin,
+} from "lucide-react";
 import { IMG } from "@/lib/images";
 
 const NAV = [
@@ -17,7 +30,8 @@ function useDarkMode() {
   const [dark, setDark] = useState(false);
   useEffect(() => {
     const saved = typeof window !== "undefined" ? localStorage.getItem("fargef-theme") : null;
-    const prefers = typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const prefers =
+      typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches;
     const isDark = saved ? saved === "dark" : prefers;
     setDark(isDark);
     document.documentElement.classList.toggle("dark", isDark);
@@ -57,9 +71,17 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-2.5 shrink-0 text-white">
-          <img src={IMG.logo} alt="FARGEF logo" className="h-10 w-10 rounded-full object-contain shrink-0" />
+          <img
+            src={IMG.logo}
+            alt="FARGEF logo"
+            className="h-10 w-10 rounded-full object-contain shrink-0"
+          />
           <div className="block min-w-0">
-            <div className="text-xs sm:text-sm font-extrabold leading-tight tracking-tight max-w-[200px] sm:max-w-none">FATHUR RAHMAN GIRL CHILD<br />EMPOWERMENT FOUNDATION</div>
+            <div className="text-xs sm:text-sm font-extrabold leading-tight tracking-tight max-w-[200px] sm:max-w-none">
+              FATHUR RAHMAN GIRL CHILD
+              <br />
+              EMPOWERMENT FOUNDATION
+            </div>
           </div>
         </Link>
 
@@ -116,7 +138,9 @@ export function SiteHeader() {
               <img src={IMG.logo} alt="" className="h-9 w-9 rounded-full" />
               <div className="text-white">
                 <div className="text-sm font-extrabold">FARGEF</div>
-                <div className="text-[10px] uppercase tracking-[0.14em] text-white/80">Every Girl is Phenomenal</div>
+                <div className="text-[10px] uppercase tracking-[0.14em] text-white/80">
+                  Every Girl is Phenomenal
+                </div>
               </div>
             </div>
             <button
@@ -162,17 +186,21 @@ export function SiteFooter() {
             <img src={IMG.logo} alt="FARGEF" className="h-12 w-12 rounded-full bg-white p-0.5" />
             <div>
               <div className="text-lg font-extrabold">FARGEF</div>
-              <div className="text-xs uppercase tracking-[0.16em] text-white/80">Every Girl is Phenomenal</div>
+              <div className="text-xs uppercase tracking-[0.16em] text-white/80">
+                Every Girl is Phenomenal
+              </div>
             </div>
           </div>
           <p className="mt-4 max-w-xs text-sm text-white/80">
-            Fathur Rahman Girl Child Empowerment Foundation — empowering girls through education,
+            Fathur Rahman Girl Child Empowerment Foundation, empowering girls through education,
             healthcare, talent and leadership.
           </p>
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold uppercase tracking-wider text-white/70">Quick Links</h4>
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-white/70">
+            Quick Links
+          </h4>
           <ul className="mt-4 space-y-2 text-sm">
             {[
               ["/projects", "Projects"],
@@ -183,7 +211,9 @@ export function SiteFooter() {
               ["/gallery", "Gallery"],
             ].map(([to, label]) => (
               <li key={to}>
-                <Link to={to} className="text-white/85 hover:text-white">{label}</Link>
+                <Link to={to} className="text-white/85 hover:text-white">
+                  {label}
+                </Link>
               </li>
             ))}
           </ul>
@@ -192,17 +222,32 @@ export function SiteFooter() {
         <div>
           <h4 className="text-sm font-semibold uppercase tracking-wider text-white/70">Reach Us</h4>
           <ul className="mt-4 space-y-3 text-sm text-white/85">
-            <li className="flex gap-2"><MapPin className="h-4 w-4 mt-0.5 shrink-0" /> Plot 165 Shagari Village Layout, Behind Shafa Petroleum Station, Dei Dei Junction, Abuja</li>
-            <li className="flex gap-2"><Phone className="h-4 w-4 mt-0.5 shrink-0" /> 0703 183 8244</li>
-            <li className="flex gap-2"><Mail className="h-4 w-4 mt-0.5 shrink-0" /> fargeftagip@gmail.com</li>
+            <li className="flex gap-2">
+              <MapPin className="h-4 w-4 mt-0.5 shrink-0" /> Plot 165 Shagari Village Layout, Behind
+              Shafa Petroleum Station, Dei Dei Junction, Abuja
+            </li>
+            <li className="flex gap-2">
+              <Phone className="h-4 w-4 mt-0.5 shrink-0" /> 0703 183 8244
+            </li>
+            <li className="flex gap-2">
+              <Mail className="h-4 w-4 mt-0.5 shrink-0" /> fargeftagip@gmail.com
+            </li>
           </ul>
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold uppercase tracking-wider text-white/70">Newsletter</h4>
-          <p className="mt-4 text-sm text-white/80">Get stories from the field, straight to your inbox.</p>
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-white/70">
+            Newsletter
+          </h4>
+          <p className="mt-4 text-sm text-white/80">
+            Get stories from the field, straight to your inbox.
+          </p>
           <form
-            onSubmit={(e) => { e.preventDefault(); (e.currentTarget as HTMLFormElement).reset(); alert("Thanks for subscribing!"); }}
+            onSubmit={(e) => {
+              e.preventDefault();
+              (e.currentTarget as HTMLFormElement).reset();
+              alert("Thanks for subscribing!");
+            }}
             className="mt-4 flex gap-2"
           >
             <input
@@ -211,17 +256,33 @@ export function SiteFooter() {
               placeholder="you@email.com"
               className="min-w-0 flex-1 rounded-full bg-white/10 px-4 py-2.5 text-sm text-white placeholder:text-white/60 outline-none ring-1 ring-white/20 focus:ring-2 focus:ring-white"
             />
-            <button className="rounded-full bg-white px-4 py-2.5 text-sm font-semibold text-[color:var(--royal)]">Join</button>
+            <button className="rounded-full bg-white px-4 py-2.5 text-sm font-semibold text-[color:var(--royal)]">
+              Join
+            </button>
           </form>
           <div className="mt-5 flex gap-2">
             {[
-              { href: "https://www.facebook.com/share/18vUFjr4tf/", Icon: Facebook, label: "Facebook" },
+              {
+                href: "https://www.facebook.com/share/18vUFjr4tf/",
+                Icon: Facebook,
+                label: "Facebook",
+              },
               { href: "#", Icon: Instagram, label: "Instagram" },
-              { href: "https://www.linkedin.com/in/ramatu-abubakar-bb8176333", Icon: Linkedin, label: "LinkedIn" },
+              {
+                href: "https://www.linkedin.com/in/ramatu-abubakar-bb8176333",
+                Icon: Linkedin,
+                label: "LinkedIn",
+              },
               { href: "https://youtube.com/@rahamaabubakar6437", Icon: Youtube, label: "YouTube" },
             ].map(({ href, Icon, label }) => (
-              <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label}
-                className="grid h-9 w-9 place-items-center rounded-full bg-white/10 ring-1 ring-white/20 hover:bg-white/20">
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={label}
+                className="grid h-9 w-9 place-items-center rounded-full bg-white/10 ring-1 ring-white/20 hover:bg-white/20"
+              >
                 <Icon className="h-4 w-4" />
               </a>
             ))}
@@ -230,7 +291,8 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-white/15">
         <div className="mx-auto max-w-7xl px-4 py-5 text-center text-xs text-white/70 sm:px-6 lg:px-8">
-          © {new Date().getFullYear()} FARGEF — Fathur Rahman Girl Child Empowerment Foundation. All Rights Reserved.
+          © {new Date().getFullYear()} FARGEF, Fathur Rahman Girl Child Empowerment Foundation. All
+          Rights Reserved.
         </div>
       </div>
     </footer>

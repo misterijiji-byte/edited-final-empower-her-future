@@ -78,14 +78,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "FARGEF — Fathur Rahman Girl Child Empowerment Foundation" },
+      { title: "FARGEF, Fathur Rahman Girl Child Empowerment Foundation" },
       {
         name: "description",
         content:
           "Empowering girls through education, healthcare, talent development and leadership across hard-to-reach communities in Nigeria.",
       },
       { name: "author", content: "FARGEF" },
-      { property: "og:title", content: "FARGEF — Every Girl is Phenomenal" },
+      { property: "og:title", content: "FARGEF, Every Girl is Phenomenal" },
       {
         property: "og:description",
         content: "Empowering Girls. Transforming Communities. Building Futures.",

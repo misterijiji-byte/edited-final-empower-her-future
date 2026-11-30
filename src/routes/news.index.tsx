@@ -9,7 +9,7 @@ const news3 = "/images/news_3.jpg";
 export const Route = createFileRoute("/news/")({
   head: () => ({
     meta: [
-      { title: "News & Updates — FARGEF" },
+      { title: "News & Updates, FARGEF" },
       { name: "description", content: "Stories, milestones and updates from FARGEF's field work." },
       { property: "og:title", content: "FARGEF News & Updates" },
       { property: "og:description", content: "Stories from the field." },
@@ -24,7 +24,7 @@ const ARTICLES = [
     date: "Nov 2026",
     tag: "Medical",
     title: "FARGEF Conducts Major Medical Outreach in Agboda Community",
-    excerpt: "₦1,550,000 in drugs and 512 beneficiaries — including children and pregnant women.",
+    excerpt: "₦1,550,000 in drugs and 512 beneficiaries, including children and pregnant women.",
   },
   {
     img: news2,
@@ -39,7 +39,7 @@ const ARTICLES = [
     tag: "STEM",
     title: "FARGEF Expands Its Empowerment Projects to STEM",
     excerpt:
-      "A new pathway in code, robotics, health-tech and data — for the next generation of female innovators.",
+      "A new pathway in code, robotics, health-tech and data, for the next generation of female innovators.",
   },
 ];
 
@@ -143,7 +143,7 @@ function NewsPage() {
               {[
                 {
                   t: "Maiden Edition · 2024",
-                  w: "Held at Nasarawa State University (NSUK) — 11 October 2024",
+                  w: "Held at Nasarawa State University (NSUK), 11 October 2024",
                   items: [
                     "6 female talents discovered",
                     "Winners awarded ₦100,000 each",
@@ -153,7 +153,7 @@ function NewsPage() {
                 },
                 {
                   t: "Second Edition · 2025",
-                  w: "Held at New Keffi Hotel — 11 October 2025",
+                  w: "Held at New Keffi Hotel, 11 October 2025",
                   items: [
                     "6 winners emerged",
                     "Winners awarded ₦200,000 each",

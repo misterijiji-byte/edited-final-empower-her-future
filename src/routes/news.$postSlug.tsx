@@ -17,13 +17,13 @@ export const Route = createFileRoute("/news/$postSlug")({
     return {
       meta: post
         ? [
-            { title: `${post.title} — FARGEF` },
+            { title: `${post.title}, FARGEF` },
             { name: "description", content: post.excerpt },
             { property: "og:title", content: post.title },
             { property: "og:description", content: post.excerpt },
             { property: "og:image", content: post.image },
           ]
-        : [{ title: "Post not found — FARGEF" }],
+        : [{ title: "Post not found, FARGEF" }],
     };
   },
   component: NewsPostPage,

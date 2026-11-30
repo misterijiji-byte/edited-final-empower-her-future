@@ -52,7 +52,7 @@ export const NEWS_POSTS: NewsPost[] = [
     blocks: [
       {
         type: "dateline",
-        text: "Afo Communities, Nasarawa State, Nigeria | 2–10 November 2026",
+        text: "Afo Communities, Nasarawa State, Nigeria | 2 to 10 November 2026",
       },
       {
         type: "lead",
