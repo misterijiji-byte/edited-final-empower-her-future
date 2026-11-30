@@ -89,7 +89,7 @@ export const NEWS_POSTS: NewsPost[] = [
       {
         type: "list",
         items: [
-          "Household economic hardship",
+          "Household conflicts",
           "Farming and harvest-season demands",
           "Mining activities",
           "Insecurity",
@@ -105,7 +105,7 @@ export const NEWS_POSTS: NewsPost[] = [
       },
       {
         type: "paragraph",
-        text: "Some schools recorded particularly low headcounts during the visits, including zero students at Government Secondary School Onda and three at Government Junior Secondary School Ebbe. These observations highlight the need for further investigation and targeted support. The figures represent student presence at the time of the visits, not total enrolment or proof of persistent absenteeism.",
+        text: "Some schools recorded particularly low headcounts during the visits, including zero students at Government Secondary School Onda and three at Government Junior Secondary School Ebbe. These observations highlight the need for further investigation and targeted support.",
       },
       {
         type: "heading",
