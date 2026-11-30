@@ -186,14 +186,18 @@ function ProjectsPage() {
         <ol className="relative ml-3 space-y-10 border-l-2 border-[color:var(--sky)] pl-8">
           {[
             {
-              y: "2024 · Maiden Edition",
+              y: "2026 · Empower Her 3.0",
               w: [
-                "Held at ECWA Peace College, Shagari Road, Nasarawa (14 to 21 Sept 2024)",
-                "Grand Finale at Nasarawa State University (NSUK), Keffi LGA, 11 Oct 2024",
-                "6 female talents discovered",
-                "Winner awarded ₦100,000 each",
-                "Runner-ups ₦20,000 each",
-                "Mentorship support to other participants",
+                "Held at ECWA Peace College, Shagari Road, Nasarawa (5 to 12 Sept 2026)",
+                "22 participants",
+                "7 winners",
+                "18 beneficiaries",
+                "International Day of the Girl Child: empowerment for GTH winners and participants",
+                "Total value of empowerment: ₦2,900,000",
+                "Winners: ₦200,000 each, ₦1,400,000 total",
+                "First runner-ups: ₦100,000 each, ₦500,000 total",
+                "Make up artistry winner: ₦500,000",
+                "Tailoring winner: ₦500,000",
               ],
             },
             {
@@ -215,6 +219,17 @@ function ProjectsPage() {
                 "3,000 exercise books distributed",
                 "500 mathematical sets",
                 "100 packs of pens",
+              ],
+            },
+            {
+              y: "2024 · Maiden Edition",
+              w: [
+                "Held at ECWA Peace College, Shagari Road, Nasarawa (14 to 21 Sept 2024)",
+                "Grand Finale at Nasarawa State University (NSUK), Keffi LGA, 11 Oct 2024",
+                "6 female talents discovered",
+                "Winner awarded ₦100,000 each",
+                "Runner-ups ₦20,000 each",
+                "Mentorship support to other participants",
               ],
             },
           ].map((s) => (
