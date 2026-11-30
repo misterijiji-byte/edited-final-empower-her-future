@@ -40,6 +40,125 @@ export type NewsPost = {
 
 export const NEWS_POSTS: NewsPost[] = [
   {
+    slug: "fargef-reaches-19-schools-education-awareness-campaign",
+    title:
+      "FARGEF Reaches 19 Secondary Schools, Records 916 Students in Education Awareness Campaign",
+    date: "Nov 2026",
+    tag: "Education",
+    excerpt:
+      "The second edition of “Education Is Light: Go Back to School Project” reached 19 schools and 916 students across Afo communities.",
+    image: educationImages[0],
+    images: educationImages,
+    blocks: [
+      {
+        type: "dateline",
+        text: "Afo Communities, Nasarawa State, Nigeria | 2–10 November 2026",
+      },
+      {
+        type: "lead",
+        text: "The Fathur Rahman Girl Child Empowerment Foundation (FARGEF), through The Afo Girl Child Initiative Platform (TAGIP), has renewed its commitment to improving access to education through the second edition of its “Education Is Light: Go Back to School Project”, an education sensitisation and awareness campaign across Afo communities in Nasarawa State, Nigeria.",
+      },
+      {
+        type: "stats",
+        items: [
+          { value: "19", label: "Secondary schools visited" },
+          { value: "916", label: "Students present during visits" },
+          { value: "1,900", label: "Exercise books distributed" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Conducted from 2 to 10 November 2026, the campaign covered 19 secondary schools, recording a combined headcount of 916 students present during the visits. The team also distributed 1,900 exercise books and other learning materials to encourage school participation and support students’ learning.",
+      },
+      {
+        type: "heading",
+        text: "Engaging the school community",
+      },
+      {
+        type: "paragraph",
+        text: "The outreach brought FARGEF/TAGIP into direct engagement with students, school administrators, teachers, Parent-Teacher Association (PTA) representatives, traditional rulers and community leaders. Discussions focused on the importance of education, barriers to school attendance and the shared responsibility of families, schools and communities in supporting children’s education.",
+      },
+      {
+        type: "heading",
+        text: "Key challenges identified",
+      },
+      {
+        type: "paragraph",
+        text: "School and community stakeholders reported several challenges affecting educational participation, including:",
+      },
+      {
+        type: "list",
+        items: [
+          "Household economic hardship",
+          "Farming and harvest-season demands",
+          "Mining activities",
+          "Insecurity",
+          "Teacher shortages",
+          "Inadequate classrooms",
+          "Limited science-teaching resources",
+          "Unreliable water supplies",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Concerns about teenage pregnancy and early marriage were also raised in relation to girls’ education and school retention.",
+      },
+      {
+        type: "paragraph",
+        text: "Some schools recorded particularly low headcounts during the visits, including zero students at Government Secondary School Onda and three at Government Junior Secondary School Ebbe. These observations highlight the need for further investigation and targeted support. The figures represent student presence at the time of the visits, not total enrolment or proof of persistent absenteeism.",
+      },
+      {
+        type: "heading",
+        text: "From awareness to action",
+      },
+      {
+        type: "paragraph",
+        text: "The findings point to the need for coordinated action involving education authorities, school management, parents, traditional institutions and community organisations. Priorities include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Verifying school attendance records",
+          "Reviewing teacher deployment and attendance",
+          "Assessing infrastructure and learning resources",
+          "Addressing safety concerns",
+          "Strengthening support for girls and other vulnerable learners",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "FARGEF/TAGIP believes that sustained progress requires more than awareness alone. It requires practical interventions, community participation and continued monitoring to help children access and remain in school.",
+      },
+      {
+        type: "heading",
+        text: "Partner with FARGEF",
+      },
+      {
+        type: "paragraph",
+        text: "FARGEF welcomes collaboration with government agencies, international development partners, philanthropic foundations, corporate organisations and other stakeholders committed to advancing education.",
+      },
+      {
+        type: "paragraph",
+        text: "Potential areas for collaboration include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Learning materials",
+          "Improved school facilities",
+          "Teacher support",
+          "Safe access to education",
+          "Girl-child retention",
+          "Community-based awareness initiatives",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Together, we can help build stronger learning environments and expand educational opportunities for children and young people in Afo communities.",
+      },
+    ],
+  },
+  {
     slug: "fargef-marks-international-day-of-the-girl-child-2026",
     title:
       "FARGEF Marks International Day of the Girl Child, Awards Seven Beneficiaries Over ₦2.9 Million",
@@ -182,125 +301,6 @@ export const NEWS_POSTS: NewsPost[] = [
       {
         type: "quote",
         text: "Seven girls have won their crowns, but perhaps the greatest victory belongs to every girl watching that stage, thinking: “I can do this too.”",
-      },
-    ],
-  },
-  {
-    slug: "fargef-reaches-19-schools-education-awareness-campaign",
-    title:
-      "FARGEF Reaches 19 Secondary Schools, Records 916 Students in Education Awareness Campaign",
-    date: "Nov 2026",
-    tag: "Education",
-    excerpt:
-      "The second edition of “Education Is Light: Go Back to School Project” reached 19 schools and 916 students across Afo communities.",
-    image: educationImages[0],
-    images: educationImages,
-    blocks: [
-      {
-        type: "dateline",
-        text: "Afo Communities, Nasarawa State, Nigeria | 2–10 November 2026",
-      },
-      {
-        type: "lead",
-        text: "The Fathur Rahman Girl Child Empowerment Foundation (FARGEF), through The Afo Girl Child Initiative Platform (TAGIP), has renewed its commitment to improving access to education through the second edition of its “Education Is Light: Go Back to School Project”, an education sensitisation and awareness campaign across Afo communities in Nasarawa State, Nigeria.",
-      },
-      {
-        type: "stats",
-        items: [
-          { value: "19", label: "Secondary schools visited" },
-          { value: "916", label: "Students present during visits" },
-          { value: "1,900", label: "Exercise books distributed" },
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Conducted from 2 to 10 November 2026, the campaign covered 19 secondary schools, recording a combined headcount of 916 students present during the visits. The team also distributed 1,900 exercise books and other learning materials to encourage school participation and support students’ learning.",
-      },
-      {
-        type: "heading",
-        text: "Engaging the school community",
-      },
-      {
-        type: "paragraph",
-        text: "The outreach brought FARGEF/TAGIP into direct engagement with students, school administrators, teachers, Parent-Teacher Association (PTA) representatives, traditional rulers and community leaders. Discussions focused on the importance of education, barriers to school attendance and the shared responsibility of families, schools and communities in supporting children’s education.",
-      },
-      {
-        type: "heading",
-        text: "Key challenges identified",
-      },
-      {
-        type: "paragraph",
-        text: "School and community stakeholders reported several challenges affecting educational participation, including:",
-      },
-      {
-        type: "list",
-        items: [
-          "Household economic hardship",
-          "Farming and harvest-season demands",
-          "Mining activities",
-          "Insecurity",
-          "Teacher shortages",
-          "Inadequate classrooms",
-          "Limited science-teaching resources",
-          "Unreliable water supplies",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Concerns about teenage pregnancy and early marriage were also raised in relation to girls’ education and school retention.",
-      },
-      {
-        type: "paragraph",
-        text: "Some schools recorded particularly low headcounts during the visits, including zero students at Government Secondary School Onda and three at Government Junior Secondary School Ebbe. These observations highlight the need for further investigation and targeted support. The figures represent student presence at the time of the visits, not total enrolment or proof of persistent absenteeism.",
-      },
-      {
-        type: "heading",
-        text: "From awareness to action",
-      },
-      {
-        type: "paragraph",
-        text: "The findings point to the need for coordinated action involving education authorities, school management, parents, traditional institutions and community organisations. Priorities include:",
-      },
-      {
-        type: "list",
-        items: [
-          "Verifying school attendance records",
-          "Reviewing teacher deployment and attendance",
-          "Assessing infrastructure and learning resources",
-          "Addressing safety concerns",
-          "Strengthening support for girls and other vulnerable learners",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "FARGEF/TAGIP believes that sustained progress requires more than awareness alone. It requires practical interventions, community participation and continued monitoring to help children access and remain in school.",
-      },
-      {
-        type: "heading",
-        text: "Partner with FARGEF",
-      },
-      {
-        type: "paragraph",
-        text: "FARGEF welcomes collaboration with government agencies, international development partners, philanthropic foundations, corporate organisations and other stakeholders committed to advancing education.",
-      },
-      {
-        type: "paragraph",
-        text: "Potential areas for collaboration include:",
-      },
-      {
-        type: "list",
-        items: [
-          "Learning materials",
-          "Improved school facilities",
-          "Teacher support",
-          "Safe access to education",
-          "Girl-child retention",
-          "Community-based awareness initiatives",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Together, we can help build stronger learning environments and expand educational opportunities for children and young people in Afo communities.",
       },
     ],
   },
