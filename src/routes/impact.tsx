@@ -21,9 +21,9 @@ const METRICS = [
   { v: <Counter to={10000} suffix="+" />, l: "Girls Empowered" },
   { v: <Counter to={1700} suffix="+" />, l: "Medical Beneficiaries" },
   { v: <Counter to={25} suffix="+" />, l: "Scholarships Awarded" },
-  { v: <Counter to={12} />, l: "Talent Winners" },
-  { v: <Counter to={17} />, l: "Communities Reached" },
-  { v: <Counter to={7} prefix="₦" suffix="M+" />, l: "Funds Invested" },
+  { v: <Counter to={19} />, l: "Talent Winners" },
+  { v: <Counter to={36} />, l: "Communities Reached" },
+  { v: <Counter to={10} prefix="₦" suffix="M+" />, l: "Funds Invested" },
 ];
 
 const STORIES = [
