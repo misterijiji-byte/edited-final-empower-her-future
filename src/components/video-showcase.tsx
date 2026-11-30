@@ -4,14 +4,14 @@ import { Play, X } from "lucide-react";
 
 const videos = [
   {
-    id: "LgFGlkEzgIY",
-    title: "Highlights of the TAGIP GTH Competition 2026",
-    label: "Competition highlights",
-  },
-  {
     id: "IXnihqP-6C8",
     title: "TAGIP GTH Competition Highlights 2",
     label: "More highlights",
+  },
+  {
+    id: "LgFGlkEzgIY",
+    title: "Highlights of the TAGIP GTH Competition 2026",
+    label: "Competition highlights",
   },
   {
     id: "QmM3zuTnDZ4",
