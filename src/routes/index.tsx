@@ -88,11 +88,11 @@ function Index() {
             {[
               { v: <Counter to={10000} suffix="+" />, l: "Student Lives Reached" },
               { v: <Counter to={1700} suffix="+" />, l: "Medical Beneficiaries" },
-              { v: <Counter to={6} />, l: "Empowerment Programs" },
+              { v: <Counter to={9} />, l: "Empowerment Programs" },
               {
                 v: (
                   <>
-                    <Counter to={7} prefix="₦" suffix="M+" />
+                    <Counter to={10} prefix="₦" suffix="M+" />
                   </>
                 ),
                 l: "Support Delivered",
