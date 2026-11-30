@@ -59,20 +59,8 @@ export const NEWS_POSTS: NewsPost[] = [
         text: "The Fathur Rahman Girl Child Empowerment Foundation (FARGEF), through The Afo Girl Child Initiative Platform (TAGIP), has renewed its commitment to improving access to education through the second edition of its “Education Is Light: Go Back to School Project”, an education sensitisation and awareness campaign across Afo communities in Nasarawa State, Nigeria.",
       },
       {
-        type: "stats",
-        items: [
-          { value: "19", label: "Secondary schools visited" },
-          { value: "916", label: "Students present during visits" },
-          { value: "1,900", label: "Exercise books distributed" },
-        ],
-      },
-      {
         type: "paragraph",
         text: "Conducted from 2 to 10 November 2026, the campaign covered 19 secondary schools, recording a combined headcount of 916 students present during the visits. The team also distributed 1,900 exercise books and other learning materials to encourage school participation and support students’ learning.",
-      },
-      {
-        type: "heading",
-        text: "Engaging the school community",
       },
       {
         type: "paragraph",
@@ -84,29 +72,11 @@ export const NEWS_POSTS: NewsPost[] = [
       },
       {
         type: "paragraph",
-        text: "School and community stakeholders reported several challenges affecting educational participation, including:",
-      },
-      {
-        type: "list",
-        items: [
-          "Conflicts (farmers-herders)",
-          "Family dysfunction",
-          "Farming and harvest-season demands",
-          "Mining activities",
-          "Insecurity",
-          "Teacher shortages",
-          "Inadequate classrooms",
-          "Limited science-teaching resources",
-          "Unreliable water supplies",
-        ],
+        text: "School and community stakeholders reported several challenges affecting educational participation, including household economic hardship, farming and harvest-season demands, mining activities, insecurity, teacher shortages, inadequate classrooms, limited science-teaching resources and unreliable water supplies. Concerns about teenage pregnancy and early marriage were also raised in relation to girls’ education and school retention.",
       },
       {
         type: "paragraph",
-        text: "Concerns about teenage pregnancy and early marriage were also raised in relation to girls’ education and school retention.",
-      },
-      {
-        type: "paragraph",
-        text: "Some schools recorded particularly low headcounts during the visits, including zero students at Government Secondary School Onda and three at Government Junior Secondary School Ebbe. These observations highlight the need for further investigation and targeted support.",
+        text: "Some schools recorded particularly low headcounts during the visits, including zero students at Government Secondary School Onda and three at Government Junior Secondary School Ebbe. These observations highlight the need for further investigation and targeted support. The figures represent student presence at the time of the visits, not total enrolment or proof of persistent absenteeism.",
       },
       {
         type: "heading",
@@ -114,17 +84,7 @@ export const NEWS_POSTS: NewsPost[] = [
       },
       {
         type: "paragraph",
-        text: "The findings point to the need for coordinated action involving education authorities, school management, parents, traditional institutions and community organisations. Priorities include:",
-      },
-      {
-        type: "list",
-        items: [
-          "Verifying school attendance records",
-          "Reviewing teacher deployment and attendance",
-          "Assessing infrastructure and learning resources",
-          "Addressing safety concerns",
-          "Strengthening support for girls and other vulnerable learners",
-        ],
+        text: "The findings point to the need for coordinated action involving education authorities, school management, parents, traditional institutions and community organisations. Priorities include verifying school attendance records, reviewing teacher deployment and attendance, assessing infrastructure and learning resources, addressing safety concerns, and strengthening support for girls and other vulnerable learners.",
       },
       {
         type: "paragraph",
@@ -140,18 +100,7 @@ export const NEWS_POSTS: NewsPost[] = [
       },
       {
         type: "paragraph",
-        text: "Potential areas for collaboration include:",
-      },
-      {
-        type: "list",
-        items: [
-          "Learning materials",
-          "Improved school facilities",
-          "Teacher support",
-          "Safe access to education",
-          "Girl-child retention",
-          "Community-based awareness initiatives",
-        ],
+        text: "Potential areas for collaboration include learning materials, improved school facilities, teacher support, safe access to education, girl-child retention and community-based awareness initiatives.",
       },
       {
         type: "paragraph",
