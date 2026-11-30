@@ -186,6 +186,14 @@ function ProjectsPage() {
         <ol className="relative ml-3 space-y-10 border-l-2 border-[color:var(--sky)] pl-8">
           {[
             {
+              y: "November 2 to 10, 2026 · Education Sensitization and Awareness Campaign, Second Edition",
+              w: [
+                "19 secondary schools",
+                "916 students sensitised",
+                "1,900 exercise books distributed",
+              ],
+            },
+            {
               y: "2026 · Empower Her 3.0",
               w: [
                 "Held at ECWA Peace College, Shagari Road, Nasarawa (5 to 12 Sept 2026)",
