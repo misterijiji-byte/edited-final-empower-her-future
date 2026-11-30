@@ -47,7 +47,7 @@ export const NEWS_POSTS: NewsPost[] = [
     tag: "Education",
     excerpt:
       "The second edition of “Education Is Light: Go Back to School Project” reached 19 schools and 916 students across Afo communities.",
-    image: educationImages[0],
+    image: `${educationBase}/thumbnail.jpg`,
     images: educationImages,
     blocks: [
       {
