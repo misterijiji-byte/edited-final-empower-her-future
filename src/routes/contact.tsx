@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { Facebook, Instagram, Linkedin, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import { SOCIAL_LINKS } from "@/lib/social-links";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -63,36 +64,38 @@ function ContactPage() {
                 Follow
               </h3>
               <div className="mt-3 flex flex-wrap gap-2">
-                {[
-                  {
-                    href: "https://www.facebook.com/share/18vUFjr4tf/",
-                    Icon: Facebook,
-                    label: "Facebook",
-                  },
-                  { href: "#", Icon: Instagram, label: "Instagram" },
-                  {
-                    href: "https://www.linkedin.com/in/ramatu-abubakar-bb8176333",
-                    Icon: Linkedin,
-                    label: "LinkedIn",
-                  },
-                  {
-                    href: "https://youtube.com/@rahamaabubakar6437",
-                    Icon: Youtube,
-                    label: "YouTube",
-                  },
-                  { href: "https://www.tiktok.com/@tagip4", Icon: Mail, label: "TikTok" },
-                ].map(({ href, Icon, label }) => (
-                  <a
-                    key={label}
-                    target="_blank"
-                    rel="noreferrer"
-                    href={href}
-                    aria-label={label}
-                    className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-2 text-sm font-semibold hover:bg-accent"
-                  >
-                    <Icon className="h-4 w-4 text-[color:var(--royal)]" /> {label}
-                  </a>
-                ))}
+                {SOCIAL_LINKS.map(({ href, Icon, label }) => {
+                  const baseClass =
+                    "inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-2 text-sm font-semibold";
+
+                  if (!href) {
+                    return (
+                      <span
+                        key={label}
+                        role="link"
+                        aria-disabled="true"
+                        aria-label={`${label} link unavailable`}
+                        title={`${label} link unavailable`}
+                        className={`${baseClass} cursor-not-allowed opacity-50`}
+                      >
+                        <Icon className="h-4 w-4 text-[color:var(--royal)]" /> {label}
+                      </span>
+                    );
+                  }
+
+                  return (
+                    <a
+                      key={label}
+                      href={href}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      aria-label={label}
+                      className={`${baseClass} hover:bg-accent`}
+                    >
+                      <Icon className="h-4 w-4 text-[color:var(--royal)]" /> {label}
+                    </a>
+                  );
+                })}
               </div>
             </div>
           </div>

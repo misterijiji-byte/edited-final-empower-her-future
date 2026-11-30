@@ -87,7 +87,7 @@ function AboutPage() {
               with traditional leaders, parents, schools and health systems.
             </p>
             <p>
-              Today, we run six empowerment programs across education, healthcare, talent and
+              Today, we run four empowerment programs across education, healthcare, talent and
               leadership, reaching thousands of students and hundreds of families every year,
               visibly, verifiably and accountably.
             </p>

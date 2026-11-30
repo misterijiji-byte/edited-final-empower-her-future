@@ -1,20 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import {
-  Menu,
-  X,
-  Moon,
-  Sun,
-  Heart,
-  Facebook,
-  Instagram,
-  Linkedin,
-  Youtube,
-  Mail,
-  Phone,
-  MapPin,
-} from "lucide-react";
+import { Menu, X, Moon, Sun, Heart, Mail, Phone, MapPin } from "lucide-react";
 import { IMG } from "@/lib/images";
+import { SOCIAL_LINKS } from "@/lib/social-links";
 
 const NAV = [
   { to: "/", label: "Home" },
@@ -261,31 +249,38 @@ export function SiteFooter() {
             </button>
           </form>
           <div className="mt-5 flex gap-2">
-            {[
-              {
-                href: "https://www.facebook.com/share/18vUFjr4tf/",
-                Icon: Facebook,
-                label: "Facebook",
-              },
-              { href: "#", Icon: Instagram, label: "Instagram" },
-              {
-                href: "https://www.linkedin.com/in/ramatu-abubakar-bb8176333",
-                Icon: Linkedin,
-                label: "LinkedIn",
-              },
-              { href: "https://youtube.com/@rahamaabubakar6437", Icon: Youtube, label: "YouTube" },
-            ].map(({ href, Icon, label }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={label}
-                className="grid h-9 w-9 place-items-center rounded-full bg-white/10 ring-1 ring-white/20 hover:bg-white/20"
-              >
-                <Icon className="h-4 w-4" />
-              </a>
-            ))}
+            {SOCIAL_LINKS.map(({ href, Icon, label }) => {
+              const baseClass =
+                "grid h-9 w-9 place-items-center rounded-full bg-white/10 ring-1 ring-white/20";
+
+              if (!href) {
+                return (
+                  <span
+                    key={label}
+                    role="link"
+                    aria-disabled="true"
+                    aria-label={`${label} link unavailable`}
+                    title={`${label} link unavailable`}
+                    className={`${baseClass} cursor-not-allowed opacity-40`}
+                  >
+                    <Icon className="h-4 w-4" />
+                  </span>
+                );
+              }
+
+              return (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label={label}
+                  className={`${baseClass} hover:bg-white/20`}
+                >
+                  <Icon className="h-4 w-4" />
+                </a>
+              );
+            })}
           </div>
         </div>
       </div>
