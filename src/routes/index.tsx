@@ -213,12 +213,12 @@ function Index() {
                 key={t}
                 className="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:-translate-y-1 hover:shadow-elevated"
               >
-                <div className="flex aspect-[4/3] items-center justify-center bg-accent/50 p-3">
+                <div className="aspect-[4/3] w-full overflow-hidden bg-accent/50">
                   <img
                     src={img}
                     alt={`${t} program highlight`}
                     loading="lazy"
-                    className="h-full w-full object-contain"
+                    className="h-full w-full object-cover"
                   />
                 </div>
                 <div className="p-7">
