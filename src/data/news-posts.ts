@@ -89,7 +89,8 @@ export const NEWS_POSTS: NewsPost[] = [
       {
         type: "list",
         items: [
-          "Household conflicts",
+          "Conflicts (farmers-herders)",
+          "Family dysfunction",
           "Farming and harvest-season demands",
           "Mining activities",
           "Insecurity",
